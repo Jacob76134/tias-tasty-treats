@@ -1,0 +1,167 @@
+@import 'tailwindcss';
+
+@theme static {
+  --color-pink: #f5a3c0; /* primary: strawberry frosting */
+  --color-pink-soft: #fbd3e1; /* photo placeholders, bot bubbles */
+  --color-cream: #fff7ee; /* background */
+  --color-raspberry: #c23b6e; /* CTAs, active states */
+  --color-raspberry-dark: #9e2c58;
+  --color-cocoa: #4a2c2a; /* text (never pure black) */
+  --color-cocoa-muted: #7a5752; /* inactive tab labels */
+  --color-butter: #ffd66b; /* badges, "Now booking" */
+  --color-line: #f0d5df; /* hairlines */
+
+  --font-display: 'Gluten', cursive;
+  --font-body: 'Nunito', sans-serif;
+
+  --radius-card: 28px;
+  --radius-bubble: 22px;
+}
+
+:root {
+  --tabbar-h: 76px;
+  --tabbar-space: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  --column: 480px;
+}
+
+@layer base {
+  html {
+    background: var(--color-cream);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-body);
+    font-weight: 600;
+    color: var(--color-cocoa);
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  [role='button'] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-raspberry);
+    outline-offset: 2px;
+  }
+  /* Raspberry on raspberry is invisible, so add a cream gap ring. */
+  .on-dark :focus-visible,
+  .on-photo :focus-visible {
+    box-shadow: 0 0 0 6px var(--color-cream);
+  }
+  @media (min-width: 481px) {
+    html {
+      background: var(--color-pink);
+    }
+  }
+}
+
+/* Feed page and open viewer: the inner scroller moves, the page never does. */
+html.is-locked,
+html.is-locked body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 16px;
+  text-align: center;
+  transition: transform 0.15s ease;
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+@utility btn-primary {
+  background: var(--color-raspberry);
+  color: var(--color-cream);
+  &:hover {
+    background: var(--color-raspberry-dark);
+  }
+}
+
+@utility chip {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 15px;
+  border: 2px solid var(--color-pink);
+  background: var(--color-cream);
+  color: var(--color-cocoa);
+  &[aria-pressed='true'] {
+    border-color: var(--color-raspberry);
+    background: var(--color-raspberry);
+    color: var(--color-cream);
+  }
+}
+
+@utility field {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 2px solid var(--color-pink);
+  background: #fff;
+  color: var(--color-cocoa);
+  font-weight: 700;
+  font-size: 16px; /* below 16px iOS zooms the page on focus */
+  &::placeholder {
+    color: var(--color-cocoa-muted);
+    opacity: 1;
+  }
+  &[aria-invalid='true'] {
+    border-color: var(--color-raspberry);
+  }
+}
+
+@utility snap-feed {
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+}
+
+@utility snap-slide {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.rise {
+  transition:
+    opacity 0.45s ease,
+    translate 0.45s ease;
+  transition-delay: calc(var(--rise, 0) * 90ms);
+}
+.is-waiting .rise {
+  opacity: 0;
+  translate: 0 12px;
+  transition: none;
+}

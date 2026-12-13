@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Order form definition</title></head><body>
+  <!-- Netlify reads this at deploy time to register the "order" form.
+       Field names must match app/composables/useOrder.ts exactly. -->
+  <form name="order" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>
+    <input type="hidden" name="form-name" value="order" />
+    <input name="bot-field" />
+    <input name="treat_type" />
+    <input name="event_date" />
+    <input name="servings" />
+    <textarea name="details"></textarea>
+    <input name="dietary" />
+    <input type="file" name="inspiration" />
+    <input name="reference_treat" />
+    <input name="name" />
+    <input name="phone" />
+    <input name="email" />
+    <input name="contact_method" />
+  </form>
+</body></html>

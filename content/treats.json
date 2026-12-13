@@ -1,0 +1,239 @@
+[
+  {
+    "id": "cascading-rose-cake",
+    "src": "/images/treats/cascading-rose-cake.jpg",
+    "alt": "Tall white cake with pink buttercream roses and mint green leaves cascading down the side",
+    "caption": "Cascading rose cake",
+    "category": "cakes",
+    "featured": true,
+    "aspect": "3/4",
+    "focus": "48% 50%"
+  },
+  {
+    "id": "christmas-cookies",
+    "src": "/images/treats/christmas-cookies.jpg",
+    "alt": "Christmas sugar cookies: a tree, a gingerbread house, a red-nosed reindeer, a peppermint and a gingerbread couple",
+    "caption": "Christmas cookies",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "9/16"
+  },
+  {
+    "id": "cupcake-bouquet",
+    "src": "/images/treats/cupcake-bouquet.jpg",
+    "alt": "Flower pot filled with cupcakes piped as pink, cream and lavender flowers, wrapped in green tissue leaves",
+    "caption": "Cupcake bouquet",
+    "category": "cupcakes",
+    "featured": true,
+    "aspect": "363/400"
+  },
+  {
+    "id": "scorpion-cake",
+    "src": "/images/treats/scorpion-cake.jpg",
+    "alt": "Round cake with a purple, blue and teal swirl, a smiling orange buttercream scorpion and gold-edged roses",
+    "caption": "Scorpion birthday cake",
+    "category": "cakes",
+    "featured": true,
+    "aspect": "3/4",
+    "focus": "50% 40%"
+  },
+  {
+    "id": "pink-bow-cookies",
+    "src": "/images/treats/pink-bow-cookies.jpg",
+    "alt": "Bow-shaped sugar cookie in shimmery soft pink icing",
+    "caption": "Pink bow cookies",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "871/1000"
+  },
+  {
+    "id": "game-day-cupcakes",
+    "src": "/images/treats/game-day-cupcakes.jpg",
+    "alt": "A dozen Chicago Bears cupcakes in navy and orange with team logos and gold footballs",
+    "caption": "Game day cupcakes",
+    "category": "cupcakes",
+    "featured": true,
+    "aspect": "3/4"
+  },
+  {
+    "id": "pearl-heart-cake",
+    "src": "/images/treats/pearl-heart-cake.jpg",
+    "alt": "Vintage-style cream cake with pink ruffled piping and a heart outlined in sugar pearls",
+    "caption": "Vintage pearl heart cake",
+    "category": "cakes",
+    "featured": true,
+    "aspect": "3/4",
+    "focus": "50% 45%"
+  },
+  {
+    "id": "easter-cookie-boxes",
+    "src": "/images/treats/easter-cookie-boxes.jpg",
+    "alt": "Two ribbon-tied gift boxes of pastel Easter cookies with bunnies, chicks, butterflies, flowers and eggs",
+    "caption": "Easter cookie boxes",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "3/4"
+  },
+  {
+    "id": "floral-loaf-cakes",
+    "src": "/images/treats/floral-loaf-cakes.jpg",
+    "alt": "Mini chocolate loaf cakes topped with orange and mauve buttercream roses, ruffles and green leaves",
+    "caption": "Fall floral loaf cakes",
+    "category": "cakes",
+    "featured": true,
+    "aspect": "3/4",
+    "focus": "40% 60%"
+  },
+  {
+    "id": "back-to-school-cookies",
+    "src": "/images/treats/back-to-school-cookies.jpg",
+    "alt": "Rows of shiny red apple sugar cookies with Welcome Back written in white icing",
+    "caption": "Back-to-school apples",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "3/4",
+    "focus": "50% 60%"
+  },
+  {
+    "id": "purple-ribbon-cupcakes",
+    "src": "/images/treats/purple-ribbon-cupcakes.jpg",
+    "alt": "A dozen purple and white swirled cupcakes, some topped with purple awareness ribbons",
+    "caption": "Purple ribbon cupcakes",
+    "category": "cupcakes",
+    "featured": true,
+    "aspect": "3/4"
+  },
+  {
+    "id": "vintage-pumpkin-cake",
+    "src": "/images/treats/vintage-pumpkin-cake.jpg",
+    "alt": "Vintage-style Halloween cake with a jack-o'-lantern face, orange shell borders and black piped ruffles and bows",
+    "caption": "Vintage pumpkin cake",
+    "category": "cakes",
+    "featured": false,
+    "aspect": "3/4",
+    "focus": "50% 40%"
+  },
+  {
+    "id": "pink-doll-cookies",
+    "src": "/images/treats/pink-doll-cookies.jpg",
+    "alt": "Pink round and flower-shaped sugar cookies with a black ponytail silhouette and white dots",
+    "caption": "Pink party cookies",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "4/3",
+    "focus": "45% 50%"
+  },
+  {
+    "id": "halloween-cookies",
+    "src": "/images/treats/halloween-cookies.jpg",
+    "alt": "Halloween sugar cookies including a poison apple, ghosts, a bat, vampire teeth, a tombstone and a dancing skeleton",
+    "caption": "Halloween cookie set",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "4/3",
+    "focus": "45% 50%"
+  },
+  {
+    "id": "antihero-cake",
+    "src": "/images/treats/antihero-cake.jpg",
+    "alt": "Red, black and white birthday cake decorated like a superhero mask with gold number 43 candles",
+    "caption": "Superhero birthday cake",
+    "category": "cakes",
+    "featured": false,
+    "aspect": "3/4"
+  },
+  {
+    "id": "turkey-cupcakes",
+    "src": "/images/treats/turkey-cupcakes.jpg",
+    "alt": "Thanksgiving turkey platter with a round cake face and fanned feathers made of red, orange and yellow cupcakes",
+    "caption": "Turkey cupcake platter",
+    "category": "cupcakes",
+    "featured": true,
+    "aspect": "4/3"
+  },
+  {
+    "id": "paris-cookie-cake",
+    "src": "/images/treats/paris-cookie-cake.jpg",
+    "alt": "Giant cookie cake with a piped Eiffel Tower, pink and purple roses and a birthday message",
+    "caption": "Paris cookie cake",
+    "category": "cookies",
+    "featured": true,
+    "aspect": "122/125"
+  },
+  {
+    "id": "rose-wreath-cake",
+    "src": "/images/treats/rose-wreath-cake.jpg",
+    "alt": "White round cake seen from above with a wreath of pink buttercream roses and mint green leaves",
+    "caption": "Rose wreath cake",
+    "category": "cakes",
+    "featured": false,
+    "aspect": "3/4",
+    "focus": "50% 45%"
+  },
+  {
+    "id": "beach-day-cookies",
+    "src": "/images/treats/beach-day-cookies.jpg",
+    "alt": "Nine summer sugar cookies including a sun, a palm tree, sunglasses, swimsuits, a pineapple, a flamingo and ice cream cones",
+    "caption": "Beach day cookies",
+    "category": "cookies",
+    "featured": false,
+    "aspect": "169/200"
+  },
+  {
+    "id": "spooky-cute-cookies",
+    "src": "/images/treats/spooky-cute-cookies.jpg",
+    "alt": "Three smiling Halloween cookies: a ghost, a green poison apple and a candy corn",
+    "caption": "Spooky cute cookies",
+    "category": "cookies",
+    "featured": false,
+    "aspect": "1000/597"
+  },
+  {
+    "id": "german-chocolate-cake",
+    "src": "/images/treats/german-chocolate-cake.jpg",
+    "alt": "Chocolate cake with ruffled chocolate buttercream and a golden coconut pecan style topping",
+    "caption": "German chocolate cake",
+    "category": "cakes",
+    "featured": false,
+    "aspect": "3/4",
+    "focus": "50% 35%"
+  },
+  {
+    "id": "thirteenth-birthday-cookies",
+    "src": "/images/treats/thirteenth-birthday-cookies.jpg",
+    "alt": "Round white sugar cookie with a pink and gold brushed background and a raised number 13",
+    "caption": "Thirteenth birthday cookies",
+    "category": "cookies",
+    "featured": false,
+    "aspect": "2000/1787"
+  },
+  {
+    "id": "jack-o-lantern-cookies",
+    "src": "/images/treats/jack-o-lantern-cookies.jpg",
+    "alt": "A dozen sugar cookies piped with orange buttercream jack-o'-lantern faces, boxed on a paper doily",
+    "caption": "Jack-o'-lantern cookies",
+    "category": "cookies",
+    "featured": false,
+    "aspect": "3/4"
+  },
+  {
+    "id": "ghost-cookies",
+    "src": "/images/treats/ghost-cookies.jpg",
+    "alt": "Plate of powdered ghost-shaped cookies with jam-filled faces",
+    "caption": "Jam-filled ghost cookies",
+    "category": "cookies",
+    "featured": false,
+    "aspect": "3/4",
+    "focus": "50% 45%"
+  },
+  {
+    "id": "valentine-cookies",
+    "src": "/images/treats/valentine-cookies.jpg",
+    "alt": "Valentine sugar cookies with an otter, a chocolate chip cookie, hearts and the words I love you like no otter",
+    "caption": "Valentine cookies",
+    "category": "cookies",
+    "featured": false,
+    "aspect": "20/13",
+    "focus": "30% 50%"
+  }
+]

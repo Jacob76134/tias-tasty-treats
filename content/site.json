@@ -1,0 +1,18 @@
+{
+  "name": "Tia's Tasty Treats",
+  "city": "Mishawaka, IN",
+  "handle": "@tiastastytreats",
+  "phone": "(574) 440-0964",
+  "email": "[EMAIL]",
+  "photo": "[PHOTO, e.g. /images/tia.jpg]",
+  "socials": {
+    "instagram": "[URL]",
+    "facebook": "[URL]",
+    "tiktok": "[URL]"
+  },
+  "bio": "[2-3 sentences from Tia]",
+  "leadTimeDays": { "cake": 14, "cupcakes": 7, "cookies": 7, "cakepops": 7, "other": 14 },
+  "pickup": "[Pickup / delivery details]",
+  "startingAt": "[Prices or 'Quotes vary by design']",
+  "replyPromise": "within a day"
+}

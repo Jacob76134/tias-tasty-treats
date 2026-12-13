@@ -1,0 +1,38 @@
+[
+  {
+    "type": "photo",
+    "treat": "cascading-rose-cake",
+    "eyebrow": "Custom bakes · Mishawaka",
+    "hint": "Swipe up for more treats",
+    "hero": true
+  },
+  {
+    "type": "info",
+    "theme": "pink",
+    "badge": "Hi there!",
+    "title": "Life's too short for boring cake.",
+    "body": "Cakes, cupcakes, cookies and cake pops, baked from scratch and made to match your party.",
+    "cta": { "label": "Start an order", "to": "/order" }
+  },
+  { "type": "photo", "treat": "christmas-cookies" },
+  {
+    "type": "info",
+    "theme": "raspberry",
+    "title": "How ordering works",
+    "steps": [
+      "Tell Tia what you're dreaming of.",
+      "She reaches out with a quote and ideas.",
+      "Pick up in Mishawaka and party."
+    ]
+  },
+  { "type": "photo", "treat": "purple-ribbon-cupcakes" },
+  { "type": "photo", "treat": "floral-loaf-cakes" },
+  {
+    "type": "info",
+    "theme": "butter",
+    "eyebrow": "Now booking",
+    "title": "Holiday cookie boxes",
+    "body": "[Order-by date and box sizes]",
+    "cta": { "label": "See all {count} treats", "to": "/treats" }
+  }
+]
