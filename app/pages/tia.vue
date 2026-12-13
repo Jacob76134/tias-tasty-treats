@@ -79,8 +79,15 @@ const contacts = (
       </a>
     </section>
 
-    <footer class="px-4 py-7 text-center text-sm font-bold text-cocoa-muted">
-      Website made with love by Jacob.
+    <footer class="px-4 pt-6 pb-3 text-center text-[11px] font-bold text-cocoa-muted">
+      Made with love by Jacob ·
+      <a
+        href="https://jacobbrewer.dev"
+        target="_blank"
+        rel="noopener"
+        class="inline-block py-3 underline underline-offset-2"
+        >jacobbrewer.dev</a
+      >
     </footer>
   </div>
 </template>

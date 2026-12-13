@@ -4,7 +4,7 @@
   "handle": "@tiastastytreats",
   "phone": "(574) 440-0964",
   "email": "[EMAIL]",
-  "photo": "[PHOTO, e.g. /images/tia.jpg]",
+  "photo": "/images/tia.jpg",
   "socials": {
     "instagram": "[URL]",
     "facebook": "[URL]",

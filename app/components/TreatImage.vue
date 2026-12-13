@@ -16,9 +16,9 @@ const ratio = computed(() => {
   return w / h
 })
 
-// Thumbs fill a 3:4 tile, so landscape photos need extra width to stay sharp.
+// Photos get cropped to fill tall spaces, so wide ones need extra width to stay sharp.
 const width = computed(() =>
-  props.variant === 'thumb' ? Math.round(240 * Math.max(1, ratio.value / 0.75)) : 560,
+  Math.round((props.variant === 'thumb' ? 240 : 560) * Math.max(1, ratio.value / 0.75)),
 )
 </script>
 

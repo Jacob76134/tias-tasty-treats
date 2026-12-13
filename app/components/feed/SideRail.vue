@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const props = defineProps<{ treat: Treat }>()
+const emit = defineEmits<{ loved: [] }>()
 const { loved, toggle } = useLoved(() => props.treat.id)
 
 // Only pop for a tap, not when the reel cuts to something already loved.
@@ -7,6 +8,7 @@ const popping = ref(false)
 function love() {
   toggle()
   popping.value = loved.value
+  if (loved.value) emit('loved')
 }
 </script>
 

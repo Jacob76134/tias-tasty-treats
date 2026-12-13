@@ -7,6 +7,7 @@ import { useIntersectionObserver } from '@vueuse/core'
  * so pausing it pauses everything, and with reduced motion it never starts.
  */
 const props = defineProps<{ shots: Treat[]; held: boolean }>()
+const emit = defineEmits<{ loved: [] }>()
 const index = defineModel<number>({ required: true })
 
 const root = useTemplateRef<HTMLElement>('root')
@@ -31,9 +32,13 @@ onMounted(() => {
 })
 onBeforeUnmount(() => window.removeEventListener('load', start))
 
-useIntersectionObserver(root, ([entry]) => (visible.value = !!entry?.isIntersecting), {
-  threshold: 0.5,
-})
+useIntersectionObserver(
+  root,
+  ([entry]) => (visible.value = (entry?.intersectionRatio ?? 0) >= 0.5),
+  {
+    threshold: 0.5,
+  },
+)
 
 /** Bumped to replay the current shot when the next photo isn't here yet. */
 const replay = ref(0)
@@ -70,7 +75,10 @@ function onTap(event: MouseEvent) {
   }
   clearTimeout(tapTimer)
   tapTimer = undefined
-  if (!loved.value) toggle()
+  if (!loved.value) {
+    toggle()
+    emit('loved')
+  }
   const box = root.value!.getBoundingClientRect()
   const id = heartId++
   const x = event.clientX - box.left
