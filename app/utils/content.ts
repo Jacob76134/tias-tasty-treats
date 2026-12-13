@@ -23,6 +23,8 @@ export interface PhotoSlide {
   eyebrow?: string
   hint?: string
   hero?: boolean
+  /** More treats the hero cuts between, TikTok style, after `treat` */
+  reel?: string[]
   video?: string
 }
 
@@ -35,6 +37,8 @@ export interface InfoSlide {
   body?: string
   steps?: string[]
   cta?: { label: string; to: string }
+  /** A quieter text link under the main button */
+  secondaryCta?: { label: string; to: string }
 }
 
 export type FeedSlide = PhotoSlide | InfoSlide

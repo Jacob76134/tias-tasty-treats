@@ -35,6 +35,8 @@ for (const treat of treats) {
 for (const slide of feed) {
   if (slide.type === 'photo' && !ids.has(slide.treat))
     errors.push(`feed.json: no treat with id "${slide.treat}"`)
+  for (const id of slide.reel ?? [])
+    if (!ids.has(id)) errors.push(`feed.json: no treat with id "${id}" for the reel`)
 }
 
 const images = new URL('public/images/', root)

@@ -1,6 +1,13 @@
 <script setup lang="ts">
 const props = defineProps<{ treat: Treat }>()
-const { loved, toggle } = useLoved(props.treat.id)
+const { loved, toggle } = useLoved(() => props.treat.id)
+
+// Only pop for a tap, not when the reel cuts to something already loved.
+const popping = ref(false)
+function love() {
+  toggle()
+  popping.value = loved.value
+}
 </script>
 
 <template>
@@ -10,9 +17,14 @@ const { loved, toggle } = useLoved(props.treat.id)
       class="rail bg-cream text-raspberry"
       :aria-label="`Love the ${treat.caption}`"
       :aria-pressed="loved"
-      @click="toggle"
+      @click="love"
     >
-      <AppIcon name="heart" :filled="loved" :class="{ pop: loved }" />
+      <AppIcon
+        name="heart"
+        :filled="loved"
+        :class="{ pop: popping }"
+        @animationend="popping = false"
+      />
     </button>
     <NuxtLink
       :to="`/treats?open=${treat.id}`"

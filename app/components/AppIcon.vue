@@ -8,6 +8,8 @@ const PATHS = {
   plus: '<path d="M12 5v14M5 12h14"/>',
   back: '<path d="M15 5l-7 7 7 7"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  up: '<path d="M6 15l6-6 6 6"/>',
+  play: '<path d="M8 5l11 7-11 7z"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   photo:
     '<rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-8 8"/>',

@@ -28,7 +28,7 @@ const { waiting } = useEntrance(root)
     <p v-if="slide.eyebrow" class="rise text-[13px] font-black tracking-widest uppercase">
       {{ slide.eyebrow }}
     </p>
-    <h2 class="rise display text-[clamp(34px,min(13.5vw,6.8dvh),54px)] leading-[0.98] text-balance">
+    <h2 class="rise display text-[clamp(34px,min(12.4vw,6.8dvh),54px)] leading-[0.98] text-balance">
       {{ slide.title }}
     </h2>
     <p v-if="body" class="rise text-lg leading-normal font-bold" style="--rise: 1">{{ body }}</p>
@@ -54,6 +54,14 @@ const { waiting } = useEntrance(root)
       style="--rise: 2"
     >
       {{ withCount(slide.cta.label) }}
+    </NuxtLink>
+    <NuxtLink
+      v-if="slide.secondaryCta"
+      :to="slide.secondaryCta.to"
+      class="rise -mt-2 flex min-h-11 items-center self-start text-[17px] font-black underline underline-offset-4"
+      style="--rise: 3"
+    >
+      {{ withCount(slide.secondaryCta.label) }}
     </NuxtLink>
   </div>
 </template>

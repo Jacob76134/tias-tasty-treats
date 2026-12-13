@@ -32,10 +32,16 @@ When replacing a photo, use a new filename. Images are cached by browsers for a 
 
 The "Cake pops" filter appears on its own once a photo uses the `cakepops` category.
 
+### The moving hero
+
+The first slide plays like a TikTok, cutting between its `treat` and the ones listed in `reel`.
+Portrait photos work best. Tap pauses, double-tap loves. Remove `reel` for a still photo.
+
 ### Hero video (optional)
 
 Put `hero.mp4` and `hero.webm` in `public/video/` and add `"video": "/video/hero.mp4"` to the first
-slide in `feed.json`. The slide's photo is the poster.
+slide in `feed.json`. It replaces the photo reel, and the
+slide's photo is the poster.
 
 ## Orders (Netlify Forms)
 

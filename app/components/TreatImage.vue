@@ -3,6 +3,8 @@ const props = defineProps<{
   treat: Treat
   variant: 'full' | 'thumb'
   eager?: boolean
+  /** Load right away without competing with the eager photo. */
+  loadNow?: boolean
   /** Show the whole photo instead of cropping it to fill. */
   contain?: boolean
   /** For when the caption right next to it already says the same thing. */
@@ -30,8 +32,8 @@ const width = computed(() =>
     format="webp"
     densities="x1 x2"
     :preload="eager ? { fetchPriority: 'high' } : false"
-    :loading="eager ? 'eager' : 'lazy'"
-    :fetchpriority="eager ? 'high' : undefined"
+    :loading="eager || loadNow ? 'eager' : 'lazy'"
+    :fetchpriority="eager ? 'high' : loadNow ? 'low' : undefined"
     decoding="async"
     class="absolute inset-0 size-full"
     :class="contain ? 'object-contain' : 'object-cover'"
